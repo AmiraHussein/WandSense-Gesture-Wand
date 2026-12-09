@@ -1,0 +1,32 @@
+sample,session,participant_id,label,hand,speed,posture,duration,notes
+wave.9c3m0xle,S01,P01,wave,right,normal,standing,10s,R1
+circle.5t8b2wnr,S01,P01,circle,right,normal,standing,10s,R1
+circle.7g2n9sdu,S01,P01,circle,left,fast,standing,10s,R2
+idle.4w1j8rcy,S01,P01,idle,left,fast,standing,10s,R2; pick-up and put-down
+circle.0h5q3vxe,S01,P01,circle,right,slow,sitting,10s,R3
+wave.3r7a5tlo,S01,P01,wave,right,slow,sitting,10s,R3
+idle.8n4c6zpw,S01,P01,idle,left,normal,sitting,10s,R4; pick-up and put-down
+wave.5j0s7gke,S01,P01,wave,left,normal,sitting,10s,R4
+wave.1p6z4hvk,S01,P01,wave,left,fast,standing,10s,R2; logged late after the count; conditions confirmed from the plan and by P01
+wave.6b3k9tqz,S02,P02,wave,left,normal,standing,10s,R1
+idle.9e2w5pxc,S02,P02,idle,left,normal,standing,10s,R1; walking
+circle.3d8g0lnf,S02,P02,circle,right,fast,standing,10s,R2
+idle.7q1v6sbt,S02,P02,idle,right,fast,standing,10s,R2; walking
+idle.4f9n2rwm,S02,P02,idle,left,slow,sitting,10s,R3; resting in hand
+wave.8s4x1gde,S02,P02,wave,left,slow,sitting,10s,R3
+circle.6k0p3vya,S02,P02,circle,left,slow,sitting,10s,R3
+wave.2u7c9mho,S02,P02,wave,right,normal,sitting,10s,R4
+idle.5l3t8zqe,S02,P02,idle,right,normal,sitting,10s,R4; pick-up and put-down; the circle before it failed (forwarder disconnected) and was not saved
+circle.4n8e2kbw,S03,P03,circle,right,normal,standing,10s,R1; test session
+idle.1c6y9hrs,S03,P03,idle,right,normal,standing,10s,R1; walking; test session
+wave.7v3l0qdm,S03,P03,wave,right,normal,standing,10s,R1; test session
+idle.3g5w8tak,S03,P03,idle,left,slow,standing,10s,R2; pick-up and put-down; test session
+wave.9p2f4xun,S03,P03,wave,left,slow,standing,10s,R2; test session
+circle.0r7m5jzc,S03,P03,circle,left,slow,standing,10s,R2; test session
+wave.5h1q6esy,S03,P03,wave,right,fast,sitting,10s,R3; test session
+circle.8b4d2wlg,S03,P03,circle,right,fast,sitting,10s,R3; test session
+idle.2t9k7rvn,S03,P03,idle,right,fast,sitting,10s,R3; resting in hand; test session
+circle.6s0x3mfa,S03,P03,circle,left,normal,sitting,10s,R4; test session
+idle.4z8j1ycp,S03,P03,idle,left,normal,sitting,10s,R4; pick-up and put-down; test session
+wave.1k5n9gto,S03,P03,wave,left,normal,sitting,10s,R4; test session
+circle.9a6j1fxw,S02,P02,circle,right,normal,sitting,10s,R4; re-recorded after the failed attempt
